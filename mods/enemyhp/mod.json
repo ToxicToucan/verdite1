@@ -1,0 +1,19 @@
+{
+  "id": "enemyhp",
+  "name": "Enemy HP Bars",
+  "version": "1.2",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "A health bar in the world over a monster you have hit, and the damage of each blow.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "menu": [
+    {"key": "numbers", "label": "DAMAGE NUMBERS", "type": "toggle", "default": true},
+    {"key": "hp_text", "label": "HP AS NUMBERS", "type": "toggle", "default": true},
+    {"key": "seconds", "label": "BAR SECONDS", "type": "number", "min": 2, "max": 20, "step": 1, "default": 6},
+    {"key": "height", "label": "BAR HEIGHT", "type": "number", "min": 0.4, "max": 3, "step": 0.1, "default": 1.2},
+    {"key": "bar_size", "label": "BAR SIZE", "type": "number", "min": 0.5, "max": 2, "step": 0.25, "default": 1},
+    {"key": "crt", "label": "CRT LOOK", "type": "toggle", "default": true}
+  ]
+}

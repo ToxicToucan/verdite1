@@ -1,0 +1,23 @@
+{
+  "id": "sprint",
+  "name": "Sprint",
+  "version": "1.4",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "Hold Shift (or click the left stick) to sprint. Stamina, off by default, limits how long: from the power gauge, or a bar of its own.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "gameplay": true,
+  "menu": [
+    {"key": "speed", "label": "SPRINT SPEED", "type": "number", "min": 1.2, "max": 4, "step": 0.2, "default": 1.6},
+    {"key": "mode", "label": "SPRINT KEY", "type": "choice", "default": "hold",
+     "choices": [{"value": "hold", "label": "HOLD"}, {"value": "toggle", "label": "TOGGLE"}]},
+    {"key": "stamina", "label": "STAMINA", "type": "toggle", "default": false},
+    {"key": "drain", "label": "STAMINA FROM", "type": "choice", "default": "power",
+     "choices": [{"value": "power", "label": "POWER GAUGE"}, {"value": "bar", "label": "OWN BAR"}]},
+    {"key": "stamina_seconds", "label": "STAMINA SECONDS", "type": "number", "min": 2, "max": 30, "step": 1, "default": 6},
+    {"key": "recover_seconds", "label": "RECOVER SECONDS", "type": "number", "min": 2, "max": 30, "step": 1, "default": 8},
+    {"key": "crt", "label": "CRT LOOK", "type": "toggle", "default": true}
+  ]
+}

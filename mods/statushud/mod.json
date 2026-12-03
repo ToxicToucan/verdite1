@@ -1,0 +1,18 @@
+{
+  "id": "statushud",
+  "name": "Status HUD",
+  "version": "1.2",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "Shows poison, curse, darkness and slow with the time left, and warns when HP is low.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "menu": [
+    {"key": "side", "label": "STATUS SIDE", "type": "choice", "default": "left",
+     "choices": [{"value": "left", "label": "LEFT"}, {"value": "right", "label": "RIGHT"}]},
+    {"key": "low_hp", "label": "LOW HP PERCENT", "type": "number", "min": 0, "max": 50, "step": 5, "default": 25},
+    {"key": "flash", "label": "LOW HP FLASH", "type": "toggle", "default": true},
+    {"key": "crt", "label": "CRT LOOK", "type": "toggle", "default": true}
+  ]
+}

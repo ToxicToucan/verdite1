@@ -1,0 +1,15 @@
+{
+  "id": "fasttalk",
+  "name": "Fast Dialogue",
+  "version": "1.1",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "People say their next line as soon as you talk to them again, instead of repeating the last one for about 11 seconds.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "gameplay": true,
+  "menu": [
+    {"key": "wait", "label": "WAIT SECONDS", "type": "number", "min": 0, "max": 10, "step": 1, "default": 0}
+  ]
+}

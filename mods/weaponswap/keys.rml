@@ -1,0 +1,20 @@
+<rml>
+<head>
+	<title>Keys</title>
+	<link type="text/rcss" href="keys.rcss"/>
+</head>
+<!-- The key page (keypage.lua fills #title, #help and #rows) -->
+<body>
+	<div id="window">
+		<div id="title"></div>
+		<p id="help"></p>
+		<div id="rows"></div>
+		<div class="line">
+			<button data-action="save">Save</button>
+			<button data-action="defaults">Defaults</button>
+			<button data-action="close">Close</button>
+			<span id="status"></span>
+		</div>
+	</div>
+</body>
+</rml>

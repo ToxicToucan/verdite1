@@ -1,0 +1,19 @@
+{
+  "id": "weaponswap",
+  "name": "Weapon Swap",
+  "version": "2.0",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "R swaps to the weapon you held before, or steps through the weapons you carry. To change the key, turn on EDIT KEYS in this mod's menu.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "gameplay": true,
+  "menu": [
+    {"key": "mode", "label": "SWAP TO", "type": "choice", "default": "last",
+     "choices": [{"value": "last", "label": "LAST WEAPON"}, {"value": "cycle", "label": "NEXT WEAPON"}]},
+    {"key": "toast", "label": "SHOW WEAPON NAME", "type": "toggle", "default": true},
+    {"key": "crt", "label": "CRT LOOK", "type": "toggle", "default": true},
+    {"key": "edit_keys", "label": "EDIT KEYS", "type": "toggle", "default": false}
+  ]
+}

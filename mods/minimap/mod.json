@@ -1,0 +1,25 @@
+{
+  "id": "minimap",
+  "name": "Minimap",
+  "version": "1.2",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "A minimap of what you have explored, and the whole floor on M: locked doors, chests, save points, fountains, people and warps. A lock shows its key once you hold it.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "menu": [
+    {"key": "minimap", "label": "CORNER MAP", "type": "toggle", "default": true},
+    {"key": "corner", "label": "MINIMAP CORNER", "type": "choice", "default": "br",
+     "choices": [{"value": "tl", "label": "TOP LEFT"}, {"value": "tr", "label": "TOP RIGHT"},
+                 {"value": "bl", "label": "BOTTOM LEFT"}, {"value": "br", "label": "BOTTOM RIGHT"}]},
+    {"key": "box", "label": "MINIMAP SIZE", "type": "number", "min": 40, "max": 96, "step": 8, "default": 56},
+    {"key": "zoom", "label": "MINIMAP ZOOM", "type": "number", "min": 1, "max": 4, "step": 1, "default": 3},
+    {"key": "map_item", "label": "MAP ITEM", "type": "choice", "default": "optional",
+     "choices": [{"value": "optional", "label": "OPTIONAL"}, {"value": "required", "label": "REQUIRED"}]},
+    {"key": "items", "label": "SHOW ITEMS", "type": "toggle", "default": true},
+    {"key": "enemies", "label": "SHOW ENEMIES", "type": "toggle", "default": false},
+    {"key": "pause", "label": "PAUSE ON MAP", "type": "toggle", "default": true},
+    {"key": "crt", "label": "CRT LOOK", "type": "toggle", "default": true}
+  ]
+}

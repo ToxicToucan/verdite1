@@ -1,0 +1,17 @@
+{
+  "id": "spellkeys",
+  "name": "Spell Hotkeys",
+  "version": "2.0",
+  "author": "ToxicToucan",
+  "api_version": "2.0",
+  "description": "Keys 1 to 5 select a learned spell, Z picks the next one. To change the keys, turn on EDIT KEYS in this mod's menu.",
+  "entry": "main.lua",
+  "default_enabled": true,
+  "enhancement": true,
+  "gameplay": true,
+  "menu": [
+    {"key": "toast", "label": "SHOW SPELL NAME", "type": "toggle", "default": true},
+    {"key": "crt", "label": "CRT LOOK", "type": "toggle", "default": true},
+    {"key": "edit_keys", "label": "EDIT KEYS", "type": "toggle", "default": false}
+  ]
+}
